@@ -130,6 +130,10 @@ body {
             .section {
                 margin-top: 8px;
 
+                &.section--compact {
+                    --experience-spacing: 4px;
+                }
+
                 .section__header {
                     border-bottom: 3px solid black;
                     font-family: var(--rubik-font);
@@ -149,7 +153,7 @@ body {
                     color: rgb(56, 67, 71);
 
                     .experience {
-                        padding-bottom: 6px;
+                        padding-bottom: var(--experience-spacing, 6px);
 
                         .experience__position {
                             font-family: var(--rubik-font);
@@ -199,7 +203,7 @@ body {
 
                     .experience:not(:first-child) {
                         border-top: 1px dashed #cccccc;
-                        padding-top: 6px;
+                        padding-top: var(--experience-spacing, 6px);
                     }
 
                     .experience:last-child {
